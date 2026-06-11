@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Animal Repository</title>
+<meta charset="utf-8">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="https://cdn.datatables.net/1.10.16/css/jquery.dataTables.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="https://cdn.datatables.net/1.10.16/js/jquery.dataTables.min.js"></script>
+<script src="js/ajaxfunctions.js"></script>
+</head>
+
+<body>
+<div class="centerdiv">
+<header><h1>Animal Database</h1></header>
+
+<section class="left">
+<h1>Neues Tier anlegen</h1>
+
+<form id="newAnimal">
+<label>Name:</label>
+<input type="text" name="name" required>
+
+<label>Typ:</label>
+<input type="text" name="type" required>
+
+<label>Gewicht (kg):</label>
+<input type="number" name="estimatedWeight" required>
+
+<label>Höhe (cm):</label>
+<input type="number" name="estimatedHeight" required>
+
+<label>Alter:</label>
+<input type="number" name="estimatedAge" required>
+
+<label>Geschlecht:</label>
+<input type="text" name="gender" required>
+
+<br>
+<input type="submit" id="newAnimalButton" value="Speichern">
+</form>
+</section>
+
+<section class="right">
+<h1>Meine Tiere</h1>
+
+<button id="loadtable">Laden</button>
+
+<table id="animaltable" class="display" width="100%">
+<thead>
+<tr>
+<th>id</th>
+<th>name</th>
+<th>type</th>
+<th>estimatedWeight</th>
+<th>estimatedHeight</th>
+<th>estimatedAge</th>
+<th>gender</th>
+</tr>
+</thead>
+</table>
+</section>
+
+<footer>Copyright (c) - 2017 by Me!</footer>
+</div>
+
+<div style="display: flex; justify-content: center; margin-top: 20px;">
+    <iframe width="360" height="640"
+        src="https://www.youtube.com/embed/4QwVrzMi89c"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+</div>
+
+</body>
+</html>
